@@ -1,0 +1,10 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"2.2MICROFARAD1, 2.2MICROFARAD2, 2.2MICROFARAD3, 2.2MICROFARAD4",0201,4,2.2microfarad,
+"C1, C2, C3, C4, C6, C8",0201,6,100nF,
+"C5, C7",0201,2,10uf,
+J1,Jack_3.5mm_PJ320E_Horizontal,1,AudioJack5,
+P1,USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical,1,USB_C_Plug_USB2.0,
+R1,0201,1,5.5kohm,
+R2,0201,1,5.5 kohm,
+R3,0201,1,6.25 kohm,
+U1,LQFP-48_7x7mm_P0.5mm,1,ALC4042 ADC/DAC,
